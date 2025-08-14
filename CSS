@@ -1,0 +1,229 @@
+<style> 
+
+/* Navigation styling */
+.main-navigation {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	gap: 2rem;
+	height: 100px; /* navigation height */
+  	align-items: center; /* vertically center flex items */
+	position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.main-navigation li {
+	list-style: none;
+	position: relative;
+}
+
+.main-navigation li a {
+	color: #3e2e1c; 
+	text-decoration: none;
+	font-size: 1.2rem;
+	font-weight: 500;
+	padding: 0.5rem 1rem;
+	display: block;
+	transition: color 0.3s ease, background-color 0.3s ease;
+	border-radius: 6px;
+}
+
+.main-navigation li a:hover {
+	background-color: #e8e0d8;
+	color: #8b5e3c;
+}
+
+/* Dropdown style */
+.main-navigation li ul {
+	display: none;
+	position: absolute;
+	top: 100%;
+	left: 0;
+	background-color: #fffaf5;
+	border-radius: 8px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+	padding: 0.5rem 0;
+	min-width: 180px;
+	z-index: 999;
+}
+
+.main-navigation li:hover > ul {
+	display: block;
+}
+
+.main-navigation li ul li {
+	width: 100%;
+}
+
+.main-navigation li ul li a {
+	padding: 0.5rem 1rem;
+	font-size: 1rem;
+	color: #3e2e1c;
+}
+
+.main-nav-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+  height: 100px;
+  z-index: 1000;
+}
+
+.site-logo img {
+  height: 100px;
+  width: auto;
+  display: block;
+}
+
+/* Header styling */
+.custom-header .header-image {
+	position: relative;
+	background-size: cover;
+	background-position: center;
+	height: 600px !important;
+	width: 100%;
+}
+
+.custom-header .header-content {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	text-align: center;
+	color: white;
+	padding: 1rem 2rem;
+	border-radius: 8px;
+}
+
+.custom-header h2 {
+	margin: 0;
+	font-size: 4rem; /* Text 1 font size */
+}
+
+.custom-header h3 {
+	margin: 7.5px;
+	font-size: 1.5rem; /* Text 2 font size */
+	font-weight: normal;
+}
+
+/* Header button styling */
+.header-button {
+	display: inline-block;
+	margin-top: 1.5rem;
+	padding: 0.75rem 2rem;
+	border: 2px solid white;
+	border-radius: 8px;
+	color: white;
+	font-size: 1.2rem;
+	text-decoration: none;
+	background-color: transparent;
+	transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.header-button:hover {
+	background-color: white;
+	color: #3e2e1c; /* Dark coffee text color */
+}
+
+/* Content 1 & 2 styling */
+.split-section {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 4rem 2rem;
+	gap: 2rem;
+}
+
+.split-section.reverse {
+	flex-direction: row-reverse;
+}
+
+.split-text, .split-media {
+	flex: 1;
+}
+
+.content1-section {
+	background-color:rgb(236, 220, 198); 
+	height: 600px;
+}
+
+.content2-section {
+	background-color:rgb(207, 183, 142); 
+	height: 600px;
+}
+
+/* Content 1 video */
+.split-media img,
+.content1-video {
+	width: 650px;
+	height: 650px;
+	object-fit: cover;
+	border-radius: 50%;
+}
+
+/* Content 2 video */
+.content2-video {
+	width: 610px;
+	height: 610px;
+	object-fit: cover;
+	border-radius: 50%;
+}
+
+/* Content 1 text styling */
+.split-text-content h2 {
+	font-size: 3.5rem;
+	color: #3e2e1c;
+	margin-bottom: 0.5rem;
+}
+
+.split-text-content h3 {
+	font-size: 2rem;
+	color: #5a4433;
+	font-weight: normal;
+	margin-bottom: 1rem;
+}
+
+.split-text-content p {
+	font-size: 1.5rem;
+	color: #333;
+	line-height: 1.6;
+	max-width: 600px;
+}
+
+/* Content 2 text styling */
+.content2-section .split-text-content h2 {
+	font-size: 3.5rem;
+	color: #3e2e1c;
+	margin-bottom: 0.5rem;
+	max-width: 900px;
+}
+
+.content2-section .split-text-content h3 {
+	font-size: 1.5rem;
+	color: #5a4433;
+	font-weight: normal;
+	max-width: 600px;
+}
+
+/* Content 2 button styling */
+.content2-button {
+	display: inline-block;
+	margin-top: 1.5rem;
+	padding: 0.75rem 2rem;
+	border: 2px solid white;
+	border-radius: 8px;
+	color: white;
+	font-size: 1.2rem;
+	text-decoration: none;
+	background-color: transparent;
+	transition: background-color 0.3s ease, color 0.3s ease;
+
+	/* Center the button */
+	position: relative;
+	left: 50%;
+	transform: translateX(-50%);
+}
+
+</style>
